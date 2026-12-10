@@ -116,6 +116,7 @@ services:
     image: alma10sd-local
     build: ./container-fs/systemd/almalinux
     privileged: true
+    cgroup: host
     volumes:
       - /sys/fs/cgroup:/sys/fs/cgroup:rw
         #cgroupns: host  ## not allowed in docker compose? not needed :)
@@ -150,6 +151,7 @@ services:
     image: ubuntu24sd-local
     build: ./container-fs/systemd/ubuntu
     restart: on-failure
+    cgroup: host
     secrets:
       - ANSIBLE_SSH_PASSPHRASE
       - ANSIBLE_ROOT_PASSWORD

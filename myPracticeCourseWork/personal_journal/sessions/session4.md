@@ -1,21 +1,27 @@
-[Personal Learning Record](../../personal_journal/personal_journal.md) | [Session Notes](../sessions/README.md) 
+[Personal Learning Record](../personalReflection.md) | [Session Notes](README.md)
 
 # Session 4
 
 ## Topics covered
-*What topics were covered in this session*
 
+*PXE Boot and NFS*
 
+PXE (Preboot Execution Environment) lets a computer boot over the network instead of from a local disk. The client sends a DHCP request, receives an IP address plus the location of a boot file, downloads that file over TFTP, and starts an installer or operating system from there. NFS (Network File System) lets machines mount a directory that lives on a remote server as though it were local, so installation files, images or home directories can be shared from one place.
+
+In this lab a Vagrant-built Ubuntu VM (`pxe_server`) was provisioned as the PXE server, with `isc-dhcp-server` installed to hand out addresses and boot instructions to clients.
 
 ## Personal Notes and research following this session
-*Which class sessions and personal research refers to technology in this proposal. Link to examples.*
 
+**How this is used in a real working environment:** Data centres and IT departments use PXE with NFS to install or re-image dozens or hundreds of machines without touching each one, which makes rollouts faster, repeatable and consistent.
 
+*Add your own research and links to examples here.*
 
 ## Exercises and results
-*What exercises did you complete. What results. Screen shots and notes*
 
+![Vagrant provisioning the PXE server and installing isc-dhcp-server](images/s4-pxe-server-provisioning.png)
 
+*Vagrant provisioning the `pxe_server` VM and installing the DHCP server package.*
 
 ## Summary of learning
-*What did you learn through these exercises*
+
+I learned how a machine can be installed or booted entirely over the network: DHCP supplies an address and boot instructions, and a server provides the files, with NFS used to share them. Setting up the Vagrant VM showed me how a PXE server is provisioned as code. The provisioning output also ended with a `cp` error for a missing config file, which showed me how important it is to check provisioning logs for failures rather than assuming everything worked.
