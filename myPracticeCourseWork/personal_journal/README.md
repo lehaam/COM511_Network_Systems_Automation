@@ -6,10 +6,10 @@
 |      |      |
 |:---- |:---- |
 | Course and Year | COM511 Network Systems Automation 2026 | 
-| Student Name | |
-| Student Number | |
-| Student Email | |
-| Github Account Username | |
+| Student Name | | Liam Dawkins
+| Student Number | | Q103127501
+| Student Email | | 0dawkl01@solent.ac.uk
+| Github Account Username | | lehaam
 | Github Submission Repository URL | |
 
 ## Introduction
