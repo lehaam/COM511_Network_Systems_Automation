@@ -14,7 +14,7 @@ In this lab a Vagrant-built Ubuntu VM (`pxe_server`) was provisioned as the PXE 
 
 **How this is used in a real working environment:** Data centres and IT departments use PXE with NFS to install or re-image dozens or hundreds of machines without touching each one, which makes rollouts faster, repeatable and consistent.
 
-*Add your own research and links to examples here.*
+https://learn.microsoft.com/en-us/troubleshoot/mem/configmgr/os-deployment/understand-pxe-boot
 
 ## Exercises and results
 
