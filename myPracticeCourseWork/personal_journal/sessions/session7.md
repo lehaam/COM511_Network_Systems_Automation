@@ -16,7 +16,8 @@ In this lab, OpenNMS Horizon was set up with two discovery ranges (one on the de
 
 **How this is used in a real working environment:** Network and operations teams rely on monitoring to spot failures before users do, and on automation to apply the same configuration safely across many servers. Together they reduce downtime and manual work.
 
-*Add your own research and links to examples here.*
+https://avendis.com/en/services-solutions/application/opennms/
+https://blog.alphabravo.io/the-ultimate-command-center-managing-terraform-and-ansible-with-semaphore-ui/
 
 ## Exercises and results
 
