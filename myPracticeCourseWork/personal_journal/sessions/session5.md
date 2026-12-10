@@ -14,7 +14,7 @@ In this lab a custom Apache image (`my-apache`) was built on Ubuntu and run as a
 
 **How this is used in a real working environment:** Teams use containers so software behaves the same on a developer's laptop, a test server and production. This removes "it works on my machine" problems and makes deployments quick to repeat or roll back.
 
-*Add your own research and links to examples here.*
+https://www.ibm.com/think/topics/docker
 
 ## Exercises and results
 
