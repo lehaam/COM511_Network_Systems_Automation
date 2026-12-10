@@ -19,7 +19,7 @@ This session worked through a series of examples of increasing complexity:
 
 **How this is used in a real working environment:** Compose is widely used to run a full application stack on a developer's machine, in test environments and on small production servers. The load-balancing example shows the same idea used to add capacity and resilience to busy websites.
 
-*Add your own research and links to examples here.*
+https://www.geeksforgeeks.org/devops/docker-compose/
 
 ## Exercises and results
 
