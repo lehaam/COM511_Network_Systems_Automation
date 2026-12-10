@@ -2,16 +2,12 @@
 [My Practice Course Work](../../myPracticeCourseWork/) | [Personal Journal](../personal_journal/)
 
 # Personal Journal
-
-|      |      |
-|:---- |:---- |
-| Course and Year | COM511 Network Systems Automation 2026 | 
-| Student Name | | Liam Dawkins
-| Student Number | | Q103127501
-| Student Email | | 0dawkl01@solent.ac.uk
-| Github Account Username | | lehaam
-| Github Submission Repository URL | |
-
+Course and Year COM511 Network Systems Automation 2026  
+Student Name - Liam Dawkins
+Student Number - Q103127501
+Student Email - 0dawkl01@solent.ac.uk
+Github account username - lehaam
+Github submission repository URL - 
 ## Introduction
 
 These Markdown pages contain my notes and reflections on the material presented in class and also my personal research and learning around the module.
