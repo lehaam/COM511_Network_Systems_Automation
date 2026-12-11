@@ -14,7 +14,7 @@ In this lab an OPNsense firewall was deployed and its web dashboard used to revi
 
 **How this is used in a real working environment:** Businesses use VPNs to let staff work remotely and to link branch offices to head office securely. OPNsense is a common low-cost alternative to commercial firewall appliances.
 
-*Add your own research and links to examples here.*
+https://docs.opnsense.org/manual/install.html
 
 ## Exercises and results
 
