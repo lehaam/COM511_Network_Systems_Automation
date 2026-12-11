@@ -20,7 +20,7 @@ In this lab a small topology was built with a Cisco router (`R1`), a switch (`Sw
 
 **How this is used in a real working environment:** Engineers use GNS3 to design and test changes before they touch live equipment, to rehearse certification labs, and to reproduce faults safely. The Ansible step shows a common pattern: test an automated change in a simulated network first, then run the same playbook across real routers and switches. Doing it this way applies a hardening change like disabling an unused HTTP server consistently on every device, without logging in to each one by hand.
 
-*Add your own research and links to examples here.*
+https://docs.gns3.com/docs/
 
 ## Exercises and results
 
