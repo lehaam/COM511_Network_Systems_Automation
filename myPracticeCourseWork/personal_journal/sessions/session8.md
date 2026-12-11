@@ -14,7 +14,7 @@ In this lab a small Node.js demo app (`k8s-demo-app`) was built as a Docker imag
 
 **How this is used in a real working environment:** Kubernetes is the standard way organisations run large containerised applications. It gives them self-healing, automatic scaling and zero-downtime updates, which matters for any service that has to stay available.
 
-*Add your own research and links to examples here.*
+https://kubernetes.io/docs/tutorials/kubernetes-basics/
 
 ## Exercises and results
 
