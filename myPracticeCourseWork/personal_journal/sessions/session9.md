@@ -20,6 +20,9 @@ https://docs.opnsense.org/manual/install.html
 
 ![OPNsense Lobby dashboard](images/s9-opnsense-dashboard.png)
 
+<img width="3115" height="340" alt="VPN 5" src="https://github.com/user-attachments/assets/b4f49c7f-a169-4c86-843f-90f68bde1a1c" />
+
+
 *The OPNsense dashboard showing system information, gateway, firewall statistics and services.*
 
 ## Summary of learning
