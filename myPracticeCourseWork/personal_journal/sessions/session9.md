@@ -1,3 +1,4 @@
+<img width="2595" height="1335" alt="VPN 1" src="https://github.com/user-attachments/assets/7057c56f-be12-42af-b50c-56ddc4fe5a44" />
 [Personal Learning Record](../personalReflection.md) | [Session Notes](README.md)
 
 # Session 9
@@ -20,7 +21,8 @@ https://docs.opnsense.org/manual/install.html
 
 ![OPNsense Lobby dashboard](images/s9-opnsense-dashboard.png)
 
-<img width="3115" height="340" alt="VPN 5" src="https://github.com/user-attachments/assets/b4f49c7f-a169-4c86-843f-90f68bde1a1c" />
+<img width="2595" height="1335" alt="VPN 1" src="https://github.com/user-attachments/assets/2b838cc9-6562-499e-b2fb-5b0b72980a1b" />
+
 
 
 *The OPNsense dashboard showing system information, gateway, firewall statistics and services.*
